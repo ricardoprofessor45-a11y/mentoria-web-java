@@ -526,4 +526,24 @@ footer { padding: 24px 0 34px; border-top: 1px solid var(--line); color: var(--m
 
 }
 
+/* Enquadramento da foto na seção Como funciona. */
+.method .method-copy .foto-mentor {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  padding-inline: min(7%, 22px);
+  object-fit: cover;
+  object-position: center 62%;
+  background-color: var(--navy);
+  margin-top: 24px;
+  border-radius: 16px;
+}
 
+@media (max-width: 700px) {
+  .method .method-copy .foto-mentor {
+    margin-inline: auto;
+  }
+}
