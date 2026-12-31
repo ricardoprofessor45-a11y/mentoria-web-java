@@ -1,327 +1,271 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta
-    name="description"
-    content="Mentoria individual em desenvolvimento web com Java e Spring Boot: lógica, POO, APIs REST, banco de dados e Git."
-  >
-  <meta name="theme-color" content="#08783f">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Aprenda Informática Aplicada por R$ 120/mês ou Java Full Stack por R$ 160/mês. Aulas individuais, on-line e ao vivo com Ricardo Figueiró."
+    />
+    <meta name="theme-color" content="#08783f" />
 
-  <title>Extends | Mentoria em Desenvolvimento Web com Java</title>
+    <title>Extends | Informática Aplicada e Mentoria Java Full Stack</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
-    rel="stylesheet"
-  >
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308783f'/%3E%3Cpath d='M17 17h11v8h-4v14c0 6 3 8 8 8v9c-12 0-17-6-17-17V25c0-5 0-8 2-8Zm30 0H36v8h4v14c0 6-3 8-8 8v9c12 0 17-6 17-17V25c0-5 0-8-2-8Z' fill='white'/%3E%3C/svg%3E"
-  >
-  <link rel="stylesheet" href="styles.css">
-
-  <style>
-    /* Foto do professor na seção "Como funciona" */
-    .method-copy .foto-mentor {
-      display: block;
-      width: 100%;
-      max-width: 320px;
-      height: auto;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      object-position: center 65%;
-      margin-top: 24px;
-      border-radius: 16px;
-    }
-
-    @media (max-width: 700px) {
-      .method-copy .foto-mentor {
-        margin-inline: auto;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <header class="topbar">
-    <div class="wrap nav">
-      <a class="brand" href="#inicio" aria-label="Voltar ao início">
-        <img src="./logo_extends.png" alt="" width="44" height="44">
-        <span class="brand-text">Extends</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#conteudos">Conteúdos</a>
-        <a href="#metodo">Como funciona</a>
-        <a href="#investimento">Investimento</a>
-        <a class="btn js-whatsapp" href="#contato">Agendar aula</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Aprender · Praticar · Evoluir</p>
-
-          <h1>Mentoria em <span>Desenvolvimento Web</span> com Java.</h1>
-
-          <p>
-            Do primeiro algoritmo à construção de aplicações web profissionais
-            com Spring Boot, APIs REST e banco de dados.
-          </p>
-
-          <div class="hero-actions">
-            <a class="btn js-whatsapp" href="#contato">
-              Agende sua aula no WhatsApp
-            </a>
-            <a class="btn ghost" href="#conteudos">
-              Ver o que você aprende
-            </a>
-          </div>
-
-          <div class="trust" aria-label="Características da mentoria">
-            <span>Aulas individuais</span>
-            <span>Prática com projetos</span>
-            <span>Ritmo personalizado</span>
-          </div>
-        </div>
-
-        <div
-          class="code-stage"
-          aria-label="Exemplo visual de código Java com Spring Boot"
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2308783f'/%3E%3Cpath d='M17 17h11v8h-4v14c0 6 3 8 8 8v9c-12 0-17-6-17-17V25c0-5 0-8 2-8Zm30 0H36v8h4v14c0 6-3 8-8 8v9c12 0 17-6 17-17V25c0-5 0-8-2-8Z' fill='white'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#inicio"
+          ><img
+            src="logo_extends.png"
+            width="44"
+            height="44"
+            alt=""
+          />Extends</a
         >
-          <div class="code-card">
-            <div class="code-top">
-              <i class="dot"></i>
-              <i class="dot"></i>
-              <i class="dot"></i>
-              <span class="file-name">ProdutoController.java</span>
-            </div>
-
-            <pre><code><span class="an">@RestController</span>
-<span class="an">@RequestMapping</span>(<span class="st">"/api/produtos"</span>)
-<span class="kw">public class</span> <span class="ty">ProdutoController</span> {
-
-  <span class="kw">private final</span> ProdutoService service;
-
-  <span class="an">@GetMapping</span>
-  <span class="kw">public</span> List&lt;Produto&gt; listar() {
-    <span class="kw">return</span> service.listarTodos();
-  }
-}</code></pre>
-          </div>
-
-          <div class="chip one">Spring Boot</div>
-          <div class="chip two">REST API</div>
-          <div class="chip three">SQL</div>
-        </div>
+        <button class="menu" aria-expanded="false" aria-controls="links">
+          Menu ☰
+        </button>
+        <nav id="links" aria-label="Navegação principal">
+          <a href="#conteudos">Cursos e valores</a>
+          <a href="#metodo">Como funciona</a>
+          <a href="#duvidas">Dúvidas</a>
+          <a class="btn wa" href="#contato">Falar com o professor</a>
+        </nav>
       </div>
-    </section>
-
-    <section class="learn" id="conteudos">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Trilha de aprendizado</p>
-          <h2>Conhecimento para sair da teoria e criar.</h2>
-          <p>
-            O conteúdo acompanha seu nível e seus objetivos. Cada conceito é
-            explicado e aplicado em exercícios ou em um projeto real.
-          </p>
-        </div>
-
-        <div class="skill-grid">
-          <article class="skill">
-            <div class="skill-code">01</div>
-            <h3>Lógica de Programação</h3>
-            <p>Variáveis, condições, repetições, funções e resolução de problemas.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">02</div>
-            <h3>Java</h3>
-            <p>Sintaxe, tipos, coleções, exceções e boas práticas da linguagem.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">03</div>
-            <h3>POO</h3>
-            <p>Classes, objetos, encapsulamento, herança, interfaces e polimorfismo.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">04</div>
-            <h3>APIs REST</h3>
-            <p>Rotas, métodos HTTP, JSON, validações e respostas bem estruturadas.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">05</div>
-            <h3>Spring Boot</h3>
-            <p>Controllers, services, repositories, injeção de dependência e organização.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">06</div>
-            <h3>Banco de Dados</h3>
-            <p>Modelagem, SQL, MySQL/PostgreSQL, JPA e relacionamentos entre entidades.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">07</div>
-            <h3>Git e GitHub</h3>
-            <p>Versionamento, branches, commits e publicação organizada dos projetos.</p>
-          </article>
-
-          <article class="skill">
-            <div class="skill-code">08</div>
-            <h3>Projeto Prático</h3>
-            <p>Planejamento, construção e evolução de uma aplicação do início ao fim.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="method" id="metodo">
-      <div class="wrap method-grid">
-        <div class="method-copy">
-          <p class="eyebrow">Acompanhamento de verdade</p>
-
-          <h2>Você aprende construindo, com orientação em cada etapa.</h2>
-
-          <p>
-            Sem aulas genéricas: começamos pelo que você já sabe e avançamos com
-            explicação clara, prática acompanhada e correção de código.
-          </p>
-
-          <img
-            class="foto-mentor"
-            src="./professor-extends.png"
-            alt="Professor da Extends."
-            loading="lazy"
-            decoding="async"
-          >
-        </div>
-
-        <div class="steps">
-          <article class="step">
-            <h3>Entendemos seu objetivo</h3>
-            <p>Primeiro emprego, faculdade, projeto próprio ou reforço técnico.</p>
-          </article>
-
-          <article class="step">
-            <h3>Montamos sua rota</h3>
-            <p>Definimos os próximos assuntos e o ritmo mais adequado.</p>
-          </article>
-
-          <article class="step">
-            <h3>Praticamos juntos</h3>
-            <p>Você escreve código, tira dúvidas e recebe orientação durante o processo.</p>
-          </article>
-
-          <article class="step">
-            <h3>Evoluímos o projeto</h3>
-            <p>Cada aula gera um avanço concreto e prepara o passo seguinte.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="pricing" id="investimento">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Mentoria personalizada</p>
-          <h2>Você escolhe como quer aprender.</h2>
-          <p>
-            Uma mentoria flexível, planejada de acordo com seus objetivos
-            e sua disponibilidade.
-          </p>
-        </div>
-
-        <div class="price-grid">
-          <article class="price-card featured">
-            <h3>Aulas e investimento flexíveis</h3>
-            <p>
-              Cada pessoa tem seu próprio ritmo de aprendizado. Por isso, a
-              quantidade de aulas e os valores são combinados diretamente comigo,
-              de acordo com suas necessidades e objetivos.
-            </p>
-
-            <ul class="mentoria-beneficios">
-              <li>Quantidade de aulas personalizada</li>
-              <li>Valores negociados individualmente</li>
-              <li>Aprendizado no seu ritmo</li>
-            </ul>
-
-            <a
-              class="btn js-whatsapp"
-              href="#contato"
-              data-plan="mentoria personalizada"
-            >
-              Conversar sobre minha mentoria
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contato">
-      <div class="wrap">
-        <div class="contact-card">
+    </header>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="wrap intro">
           <div>
-            <p class="eyebrow">Pare de apenas assistir aulas.</p>
-            <h2>Comece a programar de verdade.</h2>
-            <p>
-              Aprenda Java e Spring Boot com acompanhamento individual
-              e projetos práticos.
+            <p class="label live">Aulas individuais • On-line e ao vivo</p>
+            <h1>Do primeiro clique <span>ao primeiro sistema.</span></h1>
+            <p class="lead">
+              Ganhe autonomia no computador com Informática Aplicada ou aprenda
+              a criar aplicações web com Java. Você compartilha a tela, tira
+              dúvidas e recebe orientação enquanto pratica.
             </p>
+            <div class="actions">
+              <a class="btn" href="#conteudos"
+                >Ver cursos e valores <b aria-hidden="true">↓</b></a
+              >
+              <a class="more" href="#metodo">Como funciona</a>
+            </div>
           </div>
-
-          <div class="contact-actions">
-            <a class="btn js-whatsapp" href="#contato">
-              Quero começar no Java agora
-            </a>
+          <figure>
+            <img
+              src="professor-extends.png"
+              width="1086"
+              height="1448"
+              alt="Professor Ricardo Figueiró na estação de trabalho com código Java nas telas."
+            />
+            <figcaption>
+              <span aria-hidden="true">&gt;_</span>
+              <div>Ricardo Figueiró<small>Professor da Extends</small></div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap courses" id="conteudos">
+        <div id="investimento"></div>
+        <p class="label">Cursos e valores</p>
+        <h2>O que você quer aprender?</h2>
+        <div class="grid">
+          <article id="informatica">
+            <div class="course-top">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="3" y="4" width="26" height="18" rx="3" />
+                <path d="M16 22v6M10 28h12M3 10h26M8 7h1m3 0h1" />
+              </svg>
+              <span>2 níveis • 96 horas</span>
+            </div>
+            <h3>Informática Aplicada</h3>
+            <p>
+              Aprenda a organizar arquivos, montar uma planilha de gastos e
+              criar apresentações com segurança, mesmo que você nunca tenha
+              usado um computador.
+            </p>
+            <div class="price"><strong>R$ 120</strong> / mês</div>
+            <p class="total">12 mensalidades • Total de R$ 1.440,00</p>
+            <a
+              class="btn wa"
+              href="#contato"
+              data-plan="no curso de Informática Aplicada"
+              >Quero me matricular em Informática</a
+            >
+            <h4>96 aulas de 1 hora</h4>
+            <details>
+              <summary>Nível 1 · Primeiros passos</summary>
+              <p>
+                Nos primeiros seis meses, pratique digitação, Windows, arquivos
+                e pastas, internet segura e e-mail. Conheça os componentes do
+                computador, conecte uma impressora e imprima um PDF.
+              </p>
+              <p>
+                Na Feira de Curiosidades, você combina um texto no Word, um
+                orçamento no Excel e uma apresentação no PowerPoint.
+              </p>
+            </details>
+            <details>
+              <summary>Nível 2 · Projetos e produtividade</summary>
+              <p>
+                Nos seis meses seguintes, aprenda a recuperar arquivos, resolver
+                falhas comuns e colaborar na nuvem. Use sumários no Word,
+                fórmulas e tabelas dinâmicas no Excel e edite artes e vídeos no
+                Canva Web.
+              </p>
+              <p>
+                Na Mostra dos Clubes, apresente um clube fictício com guia,
+                orçamento, campanha e slides. Cada um dos 16 módulos do curso
+                termina com um desafio avaliado por conceito.
+              </p>
+            </details>
+          </article>
+          <article id="java">
+            <div class="course-top">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 4l-6 24" />
+              </svg>
+              <span>5 módulos • 192 horas</span>
+            </div>
+            <h3>Mentoria Java Full Stack</h3>
+            <p>
+              Comece pela lógica de programação e desenvolva um sistema web para
+              o seu portfólio, com interface, API REST em Spring Boot e banco de
+              dados.
+            </p>
+            <div class="price"><strong>R$ 160</strong> / mês</div>
+            <p class="total">12 mensalidades • Total de R$ 1.920,00</p>
+            <a
+              class="btn wa"
+              href="#contato"
+              data-plan="na Mentoria Java Full Stack"
+              >Quero me matricular em Java</a
+            >
+            <h4>96 aulas de 2 horas</h4>
+            <details>
+              <summary>Módulos 1 e 2 · Fundamentos de Java</summary>
+              <p>
+                Escreva seus primeiros algoritmos no Eclipse. Pratique
+                condições, laços e métodos em um cadastro de produtos e use
+                orientação a objetos para organizar um sistema de biblioteca.
+              </p>
+            </details>
+            <details>
+              <summary>Módulos 3 a 5 · Aplicação web</summary>
+              <p>
+                Construa uma API REST com Java, Spring Boot, JPA e MySQL.
+                Conecte a interface em HTML, CSS e JavaScript, teste as
+                operações e controle as versões com Git e GitHub.
+              </p>
+              <p>
+                No projeto final, apresente seu próprio sistema, demonstre uma
+                funcionalidade completa e documente como executar o código.
+              </p>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section id="metodo">
+        <div class="wrap">
+          <p class="label">Como funciona</p>
+          <h2>Uma aula só para você.</h2>
+          <div class="steps">
+            <div>
+              <span>01 / Horários</span>
+              <h3>Combine sua agenda</h3>
+              <p>
+                Você e o professor acertam os horários das 96 aulas ao longo de
+                12 meses, com média de oito encontros por mês.
+              </p>
+            </div>
+            <div>
+              <span>02 / Prática</span>
+              <h3>Faça junto com o professor</h3>
+              <p>
+                Você acompanha uma demonstração, faz a atividade no seu
+                computador e recebe orientação na hora de corrigir os erros.
+              </p>
+            </div>
+            <div>
+              <span>03 / Certificado</span>
+              <h3>Apresente seu projeto</h3>
+              <p>
+                Com pelo menos 75% de frequência e a entrega e apresentação do
+                projeto final, você recebe o certificado digital de curso livre
+                sem custo extra.
+              </p>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <p>
-        <strong class="js-name">Professor: Seu Nome</strong>
-        · Mentoria em Desenvolvimento Web
-      </p>
-
-      <div class="socials">
-        <span class="email-social" aria-label="E-mail">
-          <img class="social-icon" src="./gmail.png" alt="Gmail">
-          <span>ricardoprofessor45@gmail.com</span>
-        </span>
-
-        <a
-          href="https://www.instagram.com/extends_mentoria_java/"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Abrir o perfil da Extends no Instagram"
+      </section>
+      <section class="wrap faq" id="duvidas">
+        <div>
+          <p class="label">Dúvidas frequentes</p>
+          <h2>Antes de começar</h2>
+        </div>
+        <div>
+          <details>
+            <summary>Preciso fazer Informática antes de Java?</summary>
+            <p>
+              Os cursos são independentes. Se você ainda precisa de ajuda para
+              usar o computador, comece por Informática Aplicada. Se já usa o
+              computador e quer aprender a programar, a mentoria começa do zero
+              em Java.
+            </p>
+          </details>
+          <details>
+            <summary>O que preciso para acompanhar as aulas?</summary>
+            <p>
+              Um computador ou notebook e conexão à internet. Antes da
+              matrícula, converse com o professor para conferir os programas,
+              equipamentos e eventuais custos externos de cada curso.
+            </p>
+          </details>
+          <details>
+            <summary>Como funciona o pagamento?</summary>
+            <p>
+              São 12 mensalidades fixas por Pix ou depósito bancário, com
+              vencimento no dia 5 ou 10. Não há taxa de matrícula. O valor de
+              Informática Aplicada já inclui os dois níveis.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="contato" class="wrap end">
+        <div>
+          <h2>Qual curso combina com você?</h2>
+          <p>Conte ao professor o que você gostaria de aprender.</p>
+        </div>
+        <a class="btn wa" href="mailto:ricardoprofessor45@gmail.com"
+          >Conversar no WhatsApp ↗</a
         >
-          <img class="social-icon" src="./instagram.png" alt="">
-        </a>
-      </div>
-    </div>
-  </footer>
-
-  <div class="notice" id="notice" role="status" aria-live="polite">
-    A página está pronta. Para ativar o WhatsApp, substitua os dados provisórios
-    no bloco CONFIG do arquivo.
-  </div>
-
-  <script src="script.js" defer></script>
-</body>
+      </section>
+    </main>
+    <footer class="wrap">
+      <strong>Extends · Prof. Ricardo C. Figueiró</strong>
+      <a href="mailto:ricardoprofessor45@gmail.com"
+        ><img src="gmail.png" alt="" />ricardoprofessor45@gmail.com</a
+      >
+      <a
+        href="https://www.instagram.com/extends_mentoria_java/"
+        target="_blank"
+        rel="noopener noreferrer"
+        ><img src="instagram.png" alt="" />Instagram</a
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
